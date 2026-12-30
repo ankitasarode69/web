@@ -1,0 +1,81 @@
+@media (max-width: 900px) {
+  :root { --content: min(100% - 56px, 780px); }
+  .topbar { padding: 0 28px; }
+  .hero-caption { right: 28px; }.hero-scroll { left: 28px; }
+  .explorer-grid { grid-template-columns: 1.3fr .8fr; }
+  .india-map { height: 360px; }
+  .state-card-art { height: 190px; }.state-card-body { padding: 19px; }
+  .collection-grid { gap: 6%; }
+  .quest-section { padding-left: 28px; padding-right: 28px; }
+  .quest-card { padding: 32px; grid-template-columns: 75px 1fr; gap: 20px; }
+  .quest-emblem { width: 72px; height: 72px; }.quest-action { grid-column: 2; }
+  .guide-section { gap: 7%; }
+  .footer { padding: 0 28px; }
+}
+@media (max-width: 650px) {
+  :root { --content: calc(100% - 36px); }
+  html { scroll-padding-top: 70px; }
+  .topbar { height: 68px; padding: 0 18px; }
+  .wordmark { font-size: 9px; letter-spacing: 1.8px; }.wordmark-seal { font-size: 25px; }
+  .main-nav { display: none; position: absolute; top: 67px; right: 12px; left: 12px; padding: 18px; background: #1b1c17; border: 1px solid var(--line); flex-direction: column; gap: 17px; }
+  .main-nav.is-open { display: flex; }
+  .menu-toggle { display: block; }
+  .hero { height: 740px; min-height: 90svh; }
+  .hero-image { background-position: 57% center; }
+  .hero-copy { width: var(--content); margin-top: 36px; }
+  .hero h1 { font-size: clamp(56px, 15vw, 77px); letter-spacing: -1.5px; }
+  .hero-caption { right: 18px; bottom: 27px; }.hero-scroll { left: 18px; bottom: 23px; }
+  .hero-index { right: 18px; }
+  .welcome-strip { width: var(--content); min-height: 140px; gap: 14px; }
+  .guide-mark { width: 36px; height: 36px; font-size: 20px; }
+  .welcome-strip p { font-size: 13px; }.guide-signature { display: none; }
+  .explore-section { padding: 76px 0 54px; }
+  .section-heading { display: block; margin-bottom: 29px; }
+  .section-heading h2, .interlude h2, .guide-chat h2 { font-size: 43px; }
+  .section-heading > p { width: auto; max-width: 380px; margin: 16px 0 0; }
+  .explorer-grid { grid-template-columns: 1fr; }
+  .map-panel { padding: 17px 12px 14px; }
+  .map-topline { font-size: 7px; letter-spacing: .9px; }
+  .india-map { height: 320px; max-width: 400px; }
+  .map-legend { gap: 11px; font-size: 7px; letter-spacing: .1px; }
+  .map-controls { right: 12px; bottom: 35px; }
+  .state-card { border-left: 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: .8fr 1.2fr; }
+  .state-card-art { height: 100%; min-height: 235px; }
+  .state-card-body { padding: 20px 16px; }.state-card-body h3 { font-size: 26px; }
+  .state-card-body > p { min-height: 0; font-size: 10px; }
+  .state-card-facts { gap: 10px; font-size: 8px; }
+  .map-footnote { margin-top: 15px; }
+  .interlude { display: flex; flex-direction: column; align-items: stretch; gap: 28px; margin: 40px auto 66px; }
+  .interlude-photo { height: 320px; }
+  .interlude-copy { padding: 0 0 0 8px; }
+  .interlude-index { right: 2px; top: 56%; }
+  .collection-section { padding: 67px 0 72px; }
+  .collection-grid { grid-template-columns: 1fr; gap: 23px; }
+  .artifact-viewer { height: 310px; }.artifact-story { padding: 0 5px; }
+  .artifact-story h3 { font-size: 39px; }
+  .quest-section { padding: 0 18px 73px; }
+  .quest-card { padding: 23px 19px; grid-template-columns: 55px 1fr; gap: 14px; }
+  .quest-emblem { width: 53px; height: 53px; }.quest-emblem > span { font-size: 23px; }.quest-emblem small { font-size: 6px; }
+  .quest-copy h2 { font-size: 29px; }.quest-copy > p { line-height: 1.8; }
+  .quest-action { grid-column: 1 / -1; margin-top: 7px; }
+  .guide-section { padding: 0 0 69px; grid-template-columns: 1fr; gap: 20px; }
+  .guide-portrait { height: 245px; transform: scale(.84); }
+  .guide-chat { padding: 0 2px; }
+  .footer { min-height: 180px; padding: 20px 18px; display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+  .footer p { grid-column: 1 / -1; grid-row: 2; text-align: left; }
+  .footer-top { text-align: right; }
+  .modal { padding: 38px 22px 24px; }
+  .modal h2 { font-size: 36px; }
+  .journey-option { padding: 10px; gap: 8px; }.journey-option small { font-size: 8px; }
+  .storybook-modal { padding: 14px; }
+  .storybook { grid-template-columns: 1fr; }
+  .book-cover { min-height: 180px; padding: 15px 20px; }
+  .book-cover-image { background-position: center 55%; }
+  .book-cover-ornament { font-size: 23px; }.book-cover-label { position: absolute; top: 21px; left: 54px; }
+  .book-cover-bottom { font-size: 20px; }
+  .book-page { padding: 22px 20px 18px; min-height: 380px; }
+  .book-page h2 { font-size: 31px; }.story-narration { font-size: 12px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

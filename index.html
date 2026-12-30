@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10110e">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <meta name="description" content="Open the pages of Bharat Darshan, a cultural library of India's living heritage.">
+    <title>Bharat Darshan — The Living Culture of India</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="/theme-preload.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/theme.css">
+    <link rel="stylesheet" href="/css/multipage.css">
+  </head>
+  <body class="book-journey-locked" data-page="home">
+    <div class="book-opening" id="book-opening" aria-label="The Bharat Darshan book">
+      <span class="cover-ornament cover-ornament-top" aria-hidden="true">✳ &nbsp; ❋ &nbsp; ✳</span>
+      <canvas class="cover-bird-scene" id="cover-bird-scene" aria-hidden="true"></canvas>
+      <svg class="cover-bird-fallback" viewBox="0 0 120 72" aria-hidden="true" hidden>
+        <path d="M4 43c17-15 34-13 51-3 10-12 20-23 39-30-6 15-14 26-24 34 17-1 30-10 46-22-8 21-21 34-40 39-18 5-35-1-51-8L4 43Z" fill="currentColor"/>
+      </svg>
+      <button class="heritage-book" id="open-book" type="button" aria-label="Open the Bharat Darshan book">
+        <span class="book-pages-edge" aria-hidden="true"></span>
+        <span class="book-cover-face">
+          <span class="cover-border" aria-hidden="true"></span>
+          <span class="cover-mandala" aria-hidden="true">✳</span>
+          <span class="cover-small">A LIVING ATLAS OF INDIA</span>
+          <span class="cover-title">BHARAT<br>DARSHAN</span>
+          <span class="cover-rule" aria-hidden="true"></span>
+          <span class="cover-subtitle">The Living Culture of India</span>
+          <span class="cover-decor" aria-hidden="true">❋ &nbsp; ❋ &nbsp; ❋</span>
+        </span>
+      </button>
+      <p class="book-instruction">Open the book to begin your journey.</p>
+      <span class="cover-ornament cover-ornament-bottom">A JOURNEY THROUGH LIVING HERITAGE</span>
+      <span class="book-opening-light" aria-hidden="true"></span>
+    </div>
+
+    <main class="main-menu" id="main-menu" hidden aria-hidden="true">
+      <div class="menu-book">
+        <section class="menu-introduction">
+          <span class="menu-seal" aria-hidden="true">✳</span>
+          <p class="eyebrow">BHARAT DARSHAN · A LIVING ATLAS</p>
+          <h1>The book opens<br>where <em>you begin.</em></h1>
+          <p class="menu-intro-copy">A map can be a beginning. Follow it into stories, living traditions, and the hands that carry them forward.</p>
+          <p class="menu-invitation">Choose a page. The journey is yours to shape.</p>
+          <span class="menu-page-note">THE TABLE OF CONTENTS · ०१</span>
+        </section>
+        <section class="contents-page" aria-labelledby="contents-title">
+          <div class="contents-heading">
+            <span class="eyebrow">THE PAGES AHEAD</span>
+            <h2 id="contents-title">Table of Contents</h2>
+          </div>
+          <nav class="home-contents" aria-label="Choose a chapter">
+            <a class="toc-entry" href="/pages/india-map.html"><span class="toc-number">01</span><span><strong>The Living Atlas</strong><small>Choose a region and hear it speak</small></span><i>↗</i></a>
+            <a class="toc-entry" href="/pages/flight-journey.html"><span class="toc-number">02</span><span><strong>The Journey Begins</strong><small>Set out from near or far</small></span><i>↗</i></a>
+            <a class="toc-entry" href="/pages/stories.html"><span class="toc-number">03</span><span><strong>Stories &amp; Legends</strong><small>Listen for the old stories</small></span><i>↗</i></a>
+            <a class="toc-entry" href="/pages/culture.html"><span class="toc-number">04</span><span><strong>Culture &amp; Traditions</strong><small>Festivals, craft, music, and food</small></span><i>↗</i></a>
+            <a class="toc-entry" href="/pages/history.html"><span class="toc-number">05</span><span><strong>Layers of History</strong><small>Follow the traces through time</small></span><i>↗</i></a>
+            <a class="toc-entry" href="/pages/artifacts.html"><span class="toc-number">06</span><span><strong>The Heritage Museum</strong><small>Look closely at things made by hand</small></span><i>↗</i></a>
+            <a class="toc-entry" href="/pages/bookstore.html"><span class="toc-number">07</span><span><strong>The Wisdom Library</strong><small>Meet authors and find a book</small></span><i>↗</i></a>
+            <a class="toc-entry" href="/pages/culture-quest.html"><span class="toc-number">08</span><span><strong>Culture Quest</strong><small>Carry a little knowledge with you</small></span><i>↗</i></a>
+          </nav>
+          <p class="contents-footnote">Turn any page, then use the book controls to find your way.</p>
+        </section>
+      </div>
+      <footer class="menu-footer"><span>AN OPEN BOOK · AN ENDLESS LAND</span><a href="/pages/stories.html">Begin with a story <span aria-hidden="true">↗</span></a></footer>
+    </main>
+    <button class="theme-toggle theme-toggle-home" id="theme-toggle" type="button" data-theme-toggle aria-label="Switch color mode" aria-pressed="false" title="Switch color mode"></button>
+    <script type="module" src="/js/index-menu.js"></script>
+  </body>
+</html>

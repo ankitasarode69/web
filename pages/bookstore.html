@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10110e">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <title>The Wisdom Library — Bharat Darshan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="/theme-preload.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/theme.css">
+    <link rel="stylesheet" href="/css/multipage.css">
+  </head>
+  <body data-page="bookstore">
+    <div class="page-chrome" id="book-navigation"></div>
+    <dialog id="contents-dialog" aria-label="Table of Contents"></dialog>
+    <p class="page-notice" id="page-notice" role="status" hidden></p>
+    <main class="page-main">
+      <div class="page-wrap">
+        <header class="page-heading">
+          <span class="eyebrow">CHAPTER SEVEN · THE WISDOM LIBRARY</span>
+          <h1>Meet the voices behind the <em>pages.</em></h1>
+          <p>A small reading room of Indian authors and books to carry your journey onward. Browse by genre and open a book's note for details.</p>
+        </header>
+        <nav class="book-filters" id="book-filters" aria-label="Filter books by genre"></nav>
+        <section class="book-grid" id="book-grid" aria-label="Books in the library"></section>
+        <section class="book-author-card">
+          <span class="page-kicker">AUTHOR PROFILES</span>
+          <h2>Many voices, many doors.</h2>
+          <div class="book-author-list" id="book-authors"></div>
+        </section>
+      </div>
+    </main>
+    <dialog id="book-detail-dialog">
+      <span class="page-kicker" id="detail-genre"></span>
+      <h2 id="detail-title"></h2>
+      <p class="artifact-modal-source" id="detail-author"></p>
+      <p id="detail-description"></p>
+      <p id="detail-recommendation"></p>
+      <button type="button" class="text-button" data-close="book-detail-dialog">Return to the shelves</button>
+    </dialog>
+    <script type="module" src="/js/page-bootstrap.js"></script>
+  </body>
+</html>

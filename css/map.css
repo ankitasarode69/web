@@ -1,0 +1,15 @@
+.map-marker { fill: var(--gold-light); stroke: #201c14; stroke-width: 1.4px; filter: drop-shadow(0 0 6px rgba(236,193,112,.8)); }
+.map-marker-ring { fill: none; stroke: var(--gold-light); stroke-width: .7px; transform-box: fill-box; transform-origin: center; animation: map-pulse 2.2s ease-out infinite; }
+.map-origin-marker { fill: #8ec0bd; stroke: #14201d; stroke-width: 1.4px; filter: drop-shadow(0 0 7px rgba(142,192,189,.85)); }
+.map-route { fill: none; stroke: var(--gold-light); stroke-width: 1px; stroke-dasharray: 3 4; opacity: .76; }
+.map-route-glow { fill: none; stroke: rgba(226,184,109,.35); stroke-width: 4px; filter: blur(2px); }
+.journey-option { width: 100%; min-height: 68px; padding: 12px 14px; display: flex; align-items: center; gap: 13px; text-align: left; color: var(--paper); border: 1px solid var(--line); background: transparent; cursor: pointer; transition: border-color .2s, background .2s; }
+.journey-option + .journey-option { margin-top: 9px; }
+.journey-option:hover { border-color: rgba(212,170,100,.65); background: rgba(212,170,100,.06); }
+.journey-option > span:first-child { width: 30px; color: var(--gold); font-size: 19px; text-align: center; }
+.journey-option > span:nth-child(2) { display: grid; gap: 3px; flex: 1; }
+.journey-option strong { font-size: 11px; font-weight: 500; }
+.journey-option small { color: #89867d; font-size: 9px; }
+.journey-option i { color: var(--gold); font-style: normal; }
+.journey-option select { width: 112px; padding: 7px; color: var(--gold-light); background: #20211b; border: 1px solid var(--line); outline: none; font-size: 10px; }
+.location-message { min-height: 20px; margin: 12px 0 0; color: var(--gold-light) !important; font-size: 10px !important; }

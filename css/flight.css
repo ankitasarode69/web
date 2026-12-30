@@ -1,0 +1,11 @@
+.flight-modal { width: min(540px,calc(100vw - 32px)); }
+.flight-map { height: 156px; margin: 27px 0 12px; position: relative; border: 1px solid var(--line); background: radial-gradient(ellipse at 50% 50%,rgba(139,116,72,.14),transparent 72%); overflow: hidden; }
+.flight-map svg { width: 100%; height: 100%; position: absolute; inset: 0; overflow: visible; }
+#flight-trail { fill: none; stroke: var(--gold-light); stroke-width: 2px; stroke-dasharray: 8 7; stroke-dashoffset: 1000; filter: drop-shadow(0 0 4px var(--gold)); }
+.flight-origin-dot, .flight-destination-dot { width: 7px; height: 7px; border-radius: 50%; position: absolute; top: 73%; background: var(--gold-light); box-shadow: 0 0 12px var(--gold); }
+.flight-origin-dot { left: 4%; }.flight-destination-dot { right: 4%; top: 48%; }
+.flight-plane { position: absolute; top: 71%; left: 3%; font-size: 20px; color: var(--gold-light); z-index: 1; transform: translate(-50%,-50%) rotate(-16deg); text-shadow: 0 0 12px rgba(235,195,124,.7); }
+.flight-labels { display: flex; justify-content: space-between; font-size: 8px; letter-spacing: 1.15px; color: #b1a48c; }
+.flight-progress { height: 2px; background: rgba(230,217,192,.14); margin-top: 23px; }
+.flight-progress span { height: 100%; width: 0; display: block; background: var(--gold-light); box-shadow: 0 0 8px var(--gold); }
+.flight-status { min-height: 22px; font: italic 13px var(--serif) !important; text-align: center; color: var(--gold-light) !important; }

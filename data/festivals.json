@@ -1,0 +1,8 @@
+[
+  {"name":"Bihu","state":"Assam","season":"Spring","description":"A set of seasonal festivals that mark the Assamese new year with dance, drums, and harvest traditions."},
+  {"name":"Onam","state":"Kerala","season":"Late summer","description":"A harvest celebration of flower carpets, shared meals, boat races, and the welcoming of King Mahabali."},
+  {"name":"Ganesh Chaturthi","state":"Maharashtra","season":"Late summer","description":"A community celebration of Ganesha, with home and public installations, music, offerings, and a final immersion."},
+  {"name":"Teej","state":"Rajasthan","season":"Monsoon","description":"A joyful monsoon festival celebrated with songs, swings, processions, and bright traditional dress."},
+  {"name":"Dev Deepawali","state":"Uttar Pradesh","season":"Late autumn","description":"On the full moon after Diwali, lamps illuminate the ghats of Varanasi in a luminous community celebration."},
+  {"name":"Durga Puja","state":"West Bengal","season":"Autumn","description":"A major festival of artistic pandals, worship, music, and neighbourhood gatherings celebrating the goddess Durga."}
+]

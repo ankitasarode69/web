@@ -1,0 +1,62 @@
+[
+  {
+    "id": "the-room-on-the-roof",
+    "title": "The Room on the Roof",
+    "author": "Ruskin Bond",
+    "genre": "Fiction",
+    "year": "1956",
+    "cover": "cover-hills",
+    "description": "A coming-of-age novel about Rusty, a young Anglo-Indian boy who finds friendship and a sense of belonging in Dehradun.",
+    "recommendation": "For readers drawn to quiet hill towns, friendship, and the small turning points of growing up."
+  },
+  {
+    "id": "malgudi-days",
+    "title": "Malgudi Days",
+    "author": "R. K. Narayan",
+    "genre": "Short stories",
+    "year": "1943",
+    "cover": "cover-malgudi",
+    "description": "Linked stories bring the fictional South Indian town of Malgudi and its wonderfully varied residents to life.",
+    "recommendation": "A welcoming first shelf for anyone who enjoys humane, gently comic stories of everyday life."
+  },
+  {
+    "id": "pinjar",
+    "title": "Pinjar",
+    "author": "Amrita Pritam",
+    "genre": "Historical fiction",
+    "year": "1950",
+    "cover": "cover-punjab",
+    "description": "A landmark Punjabi novel that follows Puro through the upheaval and human cost of Partition.",
+    "recommendation": "For readers looking for a powerful, personal lens on a defining moment in South Asian history."
+  },
+  {
+    "id": "breast-stories",
+    "title": "Breast Stories",
+    "author": "Mahasweta Devi",
+    "genre": "Short stories",
+    "year": "1997",
+    "cover": "cover-red-earth",
+    "description": "Three translated stories by Mahasweta Devi examine power, resistance, gender, and the lives of marginalized communities.",
+    "recommendation": "For readers ready to encounter uncompromising writing about social history and resistance."
+  },
+  {
+    "id": "the-golden-gate",
+    "title": "The Golden Gate",
+    "author": "Vikram Seth",
+    "genre": "Poetry",
+    "year": "1986",
+    "cover": "cover-blue",
+    "description": "A novel in verse following a circle of friends as they navigate love, work, and change in 1980s California.",
+    "recommendation": "For readers curious about the playful possibilities of a novel written entirely in verse."
+  },
+  {
+    "id": "a-history-of-india",
+    "title": "India: A History",
+    "author": "John Keay",
+    "genre": "History",
+    "year": "2000",
+    "cover": "cover-archive",
+    "description": "A broad, readable survey of the many peoples, states, and historical turns that shaped the subcontinent.",
+    "recommendation": "A starting point for readers who want a wide historical panorama to explore further."
+  }
+]

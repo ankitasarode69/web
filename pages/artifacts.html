@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10110e">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <title>The Heritage Museum — Bharat Darshan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="/theme-preload.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/theme.css">
+    <link rel="stylesheet" href="/css/multipage.css">
+  </head>
+  <body data-page="artifacts">
+    <div class="page-chrome" id="book-navigation"></div>
+    <dialog id="contents-dialog" aria-label="Table of Contents"></dialog>
+    <p class="page-notice" id="page-notice" role="status" hidden></p>
+    <main class="page-main">
+      <div class="page-wrap">
+        <header class="page-heading">
+          <span class="eyebrow">CHAPTER SIX · ART AND HERITAGE</span>
+          <h1>An entire world in the <em>maker's hand.</em></h1>
+          <p>Enter the virtual collection. Drag to turn an object, scroll or pinch to zoom, and open its note to learn more.</p>
+        </header>
+        <section class="artifact-layout">
+          <div class="artifact-viewer">
+            <canvas id="artifact-canvas" aria-label="Interactive three-dimensional cultural artifact"></canvas>
+            <div class="artifact-fallback" id="artifact-fallback"><div class="artifact-glow"></div><div class="artifact-object">◈</div><span>HANDCRAFTED · KUTCH, GUJARAT</span></div>
+            <span class="viewer-instruction">↻ DRAG TO TURN · SCROLL TO ZOOM</span>
+            <span class="viewer-counter">01 / 03</span>
+            <button class="hotspot-button" id="artifact-hotspot" type="button" aria-label="Learn about this artifact">+</button>
+          </div>
+          <div class="artifact-copy">
+            <span class="page-kicker" id="artifact-origin">AHIR EMBROIDERY</span>
+            <h2 id="artifact-title">A mirror, a whole sky.</h2>
+            <p id="artifact-description">Tiny mirrors, bright thread, and the steady hand of an embroiderer turn cloth into a place to keep a little light.</p>
+            <div class="artifact-meta"><span id="artifact-period">KUTCH, GUJARAT</span><span>OBJECT 01 / 03</span></div>
+            <button class="page-link-quiet" id="next-artifact" type="button">Turn to another object ↗</button>
+          </div>
+        </section>
+      </div>
+    </main>
+    <dialog id="artifact-modal">
+      <span class="page-kicker">A NOTE FROM THE COLLECTION</span>
+      <h2></h2>
+      <p id="artifact-context"></p>
+      <p class="artifact-modal-source"></p>
+      <button type="button" class="text-button" data-close="artifact-modal">Close this note</button>
+    </dialog>
+    <script type="module" src="/js/page-bootstrap.js"></script>
+  </body>
+</html>

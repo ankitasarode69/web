@@ -1,0 +1,30 @@
+{
+  "images": {
+    "source": "Named, place-specific Unsplash images referenced in data/states.json and data/destinations.json. The site shows a styled placeholder if a remote image cannot load.",
+    "localFolders": [
+      "images/india/",
+      "images/maharashtra/",
+      "images/rajasthan/",
+      "images/kerala/",
+      "images/monuments/",
+      "images/festivals/",
+      "images/folk-art/",
+      "images/food/"
+    ]
+  },
+  "models": {
+    "source": "The artifact exhibition uses a procedural Three.js model and does not require downloaded model files.",
+    "localFolder": "models/"
+  },
+  "map": {
+    "source": "@svg-maps/india, a local npm dependency containing real regional SVG boundaries.",
+    "localFolder": "maps/"
+  },
+  "audio": {
+    "source": "Tone.js creates a small optional synthesized ambient motif after an explicit user gesture.",
+    "localFolder": "audio/"
+  },
+  "interface": {
+    "favicon": "favicon.svg"
+  }
+}

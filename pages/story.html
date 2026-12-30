@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10110e">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <title>A Story from the Land — Bharat Darshan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="/theme-preload.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/theme.css">
+    <link rel="stylesheet" href="/css/multipage.css">
+  </head>
+  <body data-page="story">
+    <div class="page-chrome" id="book-navigation"></div>
+    <dialog id="contents-dialog" aria-label="Table of Contents"></dialog>
+    <p class="page-notice" id="page-notice" role="status" hidden></p>
+    <main class="page-main">
+      <div class="page-wrap reader-layout">
+        <article class="story-reader" aria-labelledby="story-title">
+          <span class="page-kicker" id="story-kicker">A TALE FROM THE LAND</span>
+          <h1 id="story-title">A story is waiting.</h1>
+          <p class="story-byline" id="story-byline"></p>
+          <div class="story-reader-image" id="story-image" role="img" aria-label="Illustration for this story"></div>
+          <div id="story-paragraphs"></div>
+          <nav class="story-trail" id="story-trail" aria-label="Destinations in this story journey" hidden>
+            <p id="story-trail-progress"></p>
+            <div><a class="page-link-quiet" id="previous-destination" hidden></a><a class="page-link-quiet" id="next-destination" hidden></a></div>
+          </nav>
+          <div class="storyteller-card">
+            <span class="storyteller-portrait" aria-hidden="true">न</span>
+            <span><strong id="storyteller-name">Nila, your storyteller</strong><small>READ THE PAGE · LISTEN WHEN YOU ARE READY</small></span>
+          </div>
+        </article>
+        <aside class="story-controls" aria-label="Story narration controls">
+          <span class="page-kicker">A VOICE FROM THE PAGE</span>
+          <h2>Listen to the story</h2>
+          <div class="story-control-buttons">
+            <button type="button" id="listen-story">Listen</button>
+            <button type="button" id="pause-story" disabled>Pause</button>
+            <button type="button" id="resume-story" disabled>Resume</button>
+            <button type="button" id="replay-story">Replay</button>
+          </div>
+          <label>VOICE
+            <select class="voice-select" id="voice-select" aria-label="Narration voice"><option value="">Loading available voices…</option></select>
+          </label>
+          <progress class="story-progress" id="story-progress" max="100" value="0">0%</progress>
+          <p class="story-status" id="story-status" role="status">Narration starts only when you press Listen.</p>
+          <p class="chapter-note">VOICE AVAILABILITY DEPENDS ON YOUR BROWSER AND DEVICE</p>
+        </aside>
+      </div>
+    </main>
+    <script type="module" src="/js/page-bootstrap.js"></script>
+  </body>
+</html>

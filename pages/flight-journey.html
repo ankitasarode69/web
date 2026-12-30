@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10110e">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <title>The Journey Begins — Bharat Darshan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="/theme-preload.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/theme.css">
+    <link rel="stylesheet" href="/css/multipage.css">
+  </head>
+  <body data-page="flight-journey">
+    <div class="page-chrome" id="book-navigation"></div>
+    <dialog id="contents-dialog" aria-label="Table of Contents"></dialog>
+    <p class="page-notice" id="page-notice" role="status" hidden></p>
+    <main class="page-main">
+      <div class="page-wrap flight-layout">
+        <section class="flight-copy">
+          <span class="eyebrow">CHAPTER TWO · A VISUAL JOURNEY</span>
+          <h1>Every great story<br>starts <em>somewhere.</em></h1>
+          <p id="flight-intro">Choose where you would like the journey to begin. Your location is requested only when you ask for it.</p>
+          <div class="flight-destination"><span>YOUR DESTINATION</span><strong id="travel-state-name">Choose a place on the map first</strong></div>
+          <div class="flight-controls">
+            <button class="button-gold" type="button" id="use-location">◎ &nbsp; Use my current location</button>
+            <label class="manual-origin-label" for="manual-location">OR SET OUT FROM
+              <select id="manual-location" aria-label="Choose a starting city">
+                <option value="mumbai">Mumbai</option><option value="delhi">Delhi</option><option value="kolkata">Kolkata</option>
+                <option value="jaipur">Jaipur</option><option value="kochi">Kochi</option><option value="chennai">Chennai</option>
+              </select>
+            </label>
+            <button class="page-link-quiet" type="button" id="manual-flight" disabled>Set out from this city ↗</button>
+            <a class="page-link-quiet" id="skip-flight" href="/pages/stories.html">Skip the flight · take me to the stories →</a>
+          </div>
+          <p class="location-message" id="location-message" aria-live="polite">A visual journey, not a flight booking. You can skip the flight whenever you like.</p>
+          <a class="button-gold" id="continue-stories" href="/pages/stories.html" hidden>Open the stories <span>→</span></a>
+        </section>
+        <section class="flight-sky" aria-label="Cinematic flight route">
+          <span class="flight-label flight-label-from" id="flight-origin-label">YOUR START</span>
+          <span class="flight-label flight-label-to" id="flight-destination-label">INDIA</span>
+          <svg class="flight-route" viewBox="0 0 600 360" preserveAspectRatio="none" aria-hidden="true">
+            <path id="chapter-flight-trail" d="M44 242 Q306 22 555 130"></path>
+          </svg>
+          <span class="flight-pin flight-pin-from" aria-hidden="true">✳</span>
+          <span class="flight-pin flight-pin-to" aria-hidden="true">✳</span>
+          <span class="flight-plane" id="chapter-flight-plane" aria-hidden="true">✈</span>
+          <div class="flight-progress"><span id="chapter-flight-progress"></span></div>
+          <p class="flight-status" id="chapter-flight-status" aria-live="polite">WHEN YOU ARE READY, THE LAND WILL BE WAITING.</p>
+        </section>
+      </div>
+    </main>
+    <script type="module" src="/js/page-bootstrap.js"></script>
+  </body>
+</html>
